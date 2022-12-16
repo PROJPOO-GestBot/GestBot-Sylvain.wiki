@@ -1,5 +1,3 @@
-# libraries and technological documentation
-
 Here is some quick explanations and links abouts the technos and libraries we use for our project.
 
 
